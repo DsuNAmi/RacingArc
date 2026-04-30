@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+.DS_Store
+node_modules/
+dist/
+build/
+.venv/
+venv/
+data/uploads/*
+data/tasks/*
+data/outputs/*
+!data/uploads/.gitkeep
+!data/tasks/.gitkeep
+!data/outputs/.gitkeep
